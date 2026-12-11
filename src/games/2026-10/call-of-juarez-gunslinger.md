@@ -1,4 +1,5 @@
 ---
+eleventyExcludeFromCollections: true 
 title: "Call of Juarez Gunslinger"
 layout: game-layout.html
 tags: games
