@@ -14,6 +14,12 @@ This is a static site project built with Eleventy (11ty) for Neocities hosting.
 - `eleventy.config.js` — Eleventy configuration
 - `.copilot-instructions` — Custom Copilot rules for this workspace
 
+## New Site Handoff Guide
+
+This repository is a reference for setting up a separate Eleventy site with
+Neocities deployment. See [CONTRIBUTING.md](./CONTRIBUTING.md) for the owner
+setup, first deployment, and contributor editing workflow.
+
 ## Usage
 1. Install dependencies:
    ```sh
